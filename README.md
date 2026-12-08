@@ -19,6 +19,7 @@ Install Pillow before running the script:
 
 ```bash
 pip install Pillow
+```
 
 Usage
 Run the converter script from your terminal or IDE:
@@ -36,10 +37,3 @@ Subfolder (optional): Enter a subfolder name to create inside the main output fo
 Resize (optional): Choose whether to resize by target width (in pixels) or scale percentage.
 
 Effect (optional): Choose an effect (none, grayscale, blur, sharpen, contour, or invert) and wait for conversion to finish.
-
-Project Structure
-JPEGtoPNGConverter.py — Main interactive script for batch/single JPEG-to-PNG conversion, resizing, effects, and output folder handling.
-
-images.py — Additional project script/helper in the workspace.
-
-.gitignore — Excludes cache files, virtual environments, IDE settings, and local test images.
