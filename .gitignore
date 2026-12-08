@@ -1,0 +1,13 @@
+cd "C:\Users\srika\OneDrive\Documents\Python Project\images"
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+pic/
+*.jpg
+*.jpeg
+"@ | Out-File -FilePath ".gitignore" -Encoding utf8
+git status
